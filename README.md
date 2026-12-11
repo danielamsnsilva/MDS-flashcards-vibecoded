@@ -1,6 +1,6 @@
 # Vibecoding Flashcards
 
-A single-page flashcards study app built with React and Vite. It has no backend.
+A single-page flashcards study app made with plain JavaScript, React, HTML and CSS. It has no backend, no build step and no bundler.
 
 - 10 cards on vibecoding. Tap a card to flip it.
 - Mark each card **Known** or **To review**.
@@ -12,10 +12,15 @@ Keyboard: Space flips the card, ← → move between cards, K marks known, R mar
 
 ## Run it
 
-```bash
-npm install
-npm run dev      # start the dev server
-npm run build    # build static files into dist/
-```
+Open `index.html` in a browser. Nothing to install. It also works when served from any static host, such as GitHub Pages.
 
-The built `dist/` folder can be served from any static host.
+## Files
+
+- `index.html`: the page; loads React, then the app scripts in order
+- `css/styles.css`: all styling
+- `js/cards.js`: the questions and answers
+- `js/components/`: `Flashcard.js`, `Progress.js`, `Summary.js`
+- `js/app.js`: app state and logic; mounts the app
+- `vendor/`: React 18.3.1 and ReactDOM 18.3.1 browser builds (MIT licence), kept in the repo so the app works offline
+
+The code uses `React.createElement` (aliased as `h`) instead of JSX, because JSX needs a compiler.

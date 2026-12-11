@@ -1,4 +1,7 @@
-export const CARDS = [
+// The deck. Edit questions and answers here.
+window.Flashcards = window.Flashcards || {};
+
+window.Flashcards.CARDS = [
   { q: 'What is “vibecoding”?',
     a: 'A style of building software where you describe what you want in natural language and let an AI generate most of the code, steering by results and feel rather than writing every line yourself.' },
   { q: 'Who popularized the term “vibe coding”, and when?',
